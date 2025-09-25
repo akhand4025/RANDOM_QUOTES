@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(219, 216, 210);
+    color: rgb(87, 84, 84);
+}
+
+
+h2{
+    text-align: center;
+    margin-top: 5rem;
+    color:black
+}
+h3{
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: rgb(113, 113, 37);
+
+}
+button{
+    margin-left: 28rem;
+    margin-top: 2rem;
+    border-radius: 2rem;
+    border:2px,solid,black;
+    color: rgb(7, 6, 6);
+    background-color: rgb(97, 193, 104);
+    cursor: pointer;
+    
+}

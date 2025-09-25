@@ -1,0 +1,1 @@
+Random Quotes App is a simple React application that displays inspirational quotes. Users can generate a new quote at the click of a button. This project is designed to practice React, useState, useEffect, and optionally Node.js for CORS handling.
